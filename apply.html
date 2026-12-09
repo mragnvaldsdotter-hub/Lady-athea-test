@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Crew application | Lady Athena Sailing</title>
+<meta name="description" content="Crew application for a leg aboard Lady Athena. Sent to you by Alf after he has confirmed a berth.">
+<meta name="theme-color" content="#14343B">
+<link rel="canonical" href="https://sail-athena-the-arc.com/apply.html">
+<link rel="icon" href="assets/logo/symbol-colour-outlined.svg" type="image/svg+xml">
+<!-- STATISTICS: paste the cookie-free analytics script here once the account exists (see README-SAJT.md) -->
+
+<link rel="preload" href="assets/fonts/CormorantGaramond-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap headbar">
+    <a class="brand" href="index.html"><img src="assets/logo/horizontal-colour-outlined.svg" alt="Lady Athena Sailing" height="48"></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <ul>
+        <li><a href="voyages.html">Voyages</a></li>
+        <li><a href="yacht.html">The yacht</a></li>
+        <li><a href="life-aboard.html">Life aboard</a></li>
+        <li><a href="captain.html">Meet the captain</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a class="btn btn-small" href="voyages.html#legs">Book your voyage</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-head"><div class="wrap">
+  <h1>Crew application</h1>
+  <p class="lead">Fill this in once Alf has confirmed that there is a berth for you. When you have sent it, Alf sends you an invoice for the 50% deposit. Your place is secured when the deposit is paid.</p>
+</div></section>
+
+<section class="wrap block grid2">
+  <form id="application" name="application" method="POST" action="thanks.html" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+    <input type="hidden" name="form-name" value="application">
+    <p hidden><label>Leave this field empty <input name="bot-field"></label></p>
+    <p class="small">Fields marked * are required.</p>
+
+    <h2>About you</h2>
+    <div class="field"><label for="forename">First name *</label><input id="forename" name="forename" autocomplete="given-name" required aria-describedby="forename-err"><p class="err" id="forename-err" hidden>Please enter your first name.</p></div>
+    <div class="field"><label for="surname">Surname *</label><input id="surname" name="surname" autocomplete="family-name" required aria-describedby="surname-err"><p class="err" id="surname-err" hidden>Please enter your surname.</p></div>
+    <div class="field"><label for="nickname">Nickname</label><input id="nickname" name="nickname"></div>
+    <div class="field"><label for="dob">Date of birth *</label><input id="dob" name="dob" type="date" autocomplete="bday" required aria-describedby="dob-err"><p class="err" id="dob-err" hidden>Please enter your date of birth.</p></div>
+    <div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-err"><p class="err" id="email-err" hidden>Please enter a valid email address.</p></div>
+    <div class="field"><label for="phone">Phone *</label><input id="phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="phone-err"><p class="err" id="phone-err" hidden>Please enter your phone number.</p></div>
+    <div class="field"><label for="address">Address *</label><textarea id="address" name="address" rows="3" autocomplete="street-address" required aria-describedby="address-err"></textarea><p class="err" id="address-err" hidden>Please enter your address.</p></div>
+    <div class="field"><label for="citizenship">Country of citizenship *</label><input id="citizenship" name="citizenship" required aria-describedby="citizenship-err"><p class="err" id="citizenship-err" hidden>Please enter your country of citizenship.</p></div>
+    <div class="field"><label for="gender">Gender</label><input id="gender" name="gender"></div>
+    <div class="field"><label for="heightweight">Height / weight</label><input id="heightweight" name="heightweight" placeholder="For example: 175 cm / 70 kg"></div>
+
+    <h2>Sailing and safety</h2>
+    <div class="field"><label for="exp">Sailing experience *</label><textarea id="exp" name="exp" rows="4" required aria-describedby="exp-err"></textarea><p class="err" id="exp-err" hidden>Please tell us about your sailing experience.</p></div>
+    <div class="field"><label for="emergency">Emergency contact: name, phone and email *</label><textarea id="emergency" name="emergency" rows="3" required aria-describedby="emergency-err"></textarea><p class="err" id="emergency-err" hidden>Please enter an emergency contact.</p></div>
+    <div class="field"><label for="swim">Can you swim at least 250 metres? *</label>
+      <select id="swim" name="swim" required aria-describedby="swim-err">
+        <option value="">Choose</option>
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+      </select><p class="err" id="swim-err" hidden>Please answer the swimming question. You must be able to swim at least 250 metres.</p></div>
+
+    <h2>Your voyage</h2>
+    <div class="field"><label for="leg">Which leg? *</label>
+      <select id="leg" name="leg" required aria-describedby="leg-err">
+        <option value="">Choose a leg</option>
+<option value="1">Leg 1: Rio Dulce &rarr; Isla Mujeres, 1&ndash;14 Dec 2026</option>
+<option value="2">Leg 2: Isla Mujeres &rarr; Jamaica, 18 Dec 2026 &ndash; 2 Jan 2027</option>
+<option value="3">Leg 3: Jamaica &rarr; British Virgin Islands, 9&ndash;23 Jan 2027</option>
+<option value="4">Leg 4: British Virgin Islands &rarr; St Martin, 1&ndash;14 Feb 2027</option>
+<option value="5">Leg 5: St Martin &rarr; Antigua, 20 Feb &ndash; 6 Mar 2027</option>
+<option value="6">Leg 6: Antigua &rarr; Martinique, 15 Mar &ndash; 4 Apr 2027</option>
+<option value="7">Leg 7: Martinique &rarr; Grenada, 11&ndash;25 Apr 2027</option>
+        <option value="several">More than one leg</option>
+      </select><p class="err" id="leg-err" hidden>Please choose a leg.</p></div>
+
+    <h2>Agreement</h2>
+    <div class="card">
+      <p><strong>Deposit and cancellation.</strong> To reserve your berth you pay 50% of the total fee as a deposit. The deposit is not refundable. The final 50% is due 45 days before the start. If you cancel in writing 45 days or more before the start, you are not billed the final 50%. If you cancel later and have paid the final 50%, you get your money back if Alf can rebook your berth. Otherwise your payment can be credited toward a future voyage. Read the full <a href="terms.html">booking terms</a>.</p>
+      <p><strong>Risk.</strong> You join as crew at your own risk. You cannot hold the captain or the mate responsible for any claim for bodily injury, emotional trauma, death or property damage resulting from negligence or unseaworthiness of the vessel or other acts, however caused, as a result of your taking part in this expedition. This includes illness.</p>
+      <p><strong>Damage.</strong> If you are responsible for damage to the yacht, you are also responsible for the cost of repairing it.</p>
+    </div>
+    <div class="field check"><input id="agree" name="agree" type="checkbox" required aria-describedby="agree-err"><label for="agree">I have read and understood all of the above and I agree to it. *</label><p class="err" id="agree-err" hidden>Please tick the box to continue.</p></div>
+    <div class="field"><label for="signature">Signature: type your full name *</label><input id="signature" name="signature" autocomplete="name" required aria-describedby="signature-err"><p class="err" id="signature-err" hidden>Please type your full name to sign.</p></div>
+    <div class="field check"><input id="consent" name="consent" type="checkbox" required aria-describedby="consent-err"><label for="consent">I agree that my details are used to plan the voyage and handle payment and safety, as described in the <a href="privacy.html">privacy notice</a>. *</label><p class="err" id="consent-err" hidden>Please tick the box to continue.</p></div>
+
+    <p><button class="btn" type="submit">Send crew application</button></p>
+    <p class="small" id="form-result" role="status" hidden><strong>Your email app should open now.</strong> If nothing happens, please email your details to alf.grell@me.com.</p>
+    <p class="small" id="form-note">Your application goes to Alf. The date of your reservation is recorded when you send it. Read how we handle your details in the <a href="privacy.html">privacy notice</a>.</p>
+  </form>
+  <aside class="card">
+    <h2>Questions?</h2>
+    <p>Phone or WhatsApp: <a href="tel:+46793594169">+46 793 594 169</a><br>
+    Email: <a href="mailto:alf.grell@me.com">alf.grell@me.com</a></p>
+    <h3>Your details</h3>
+    <p class="small">This application contains personal details. We use them only to plan the voyage, for your safety and for payment, and we do not share them.</p>
+    <h3>What happens next</h3>
+    <p class="small">Alf sends you an invoice for the 50% deposit. Your berth is secured when it is paid. The final 50% is invoiced later and is due 45 days before the start.</p>
+  </aside>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap foot">
+    <div>
+      <img src="assets/logo/horizontal-reverse-outlined.svg" alt="Lady Athena Sailing" height="44">
+      <p>Real sailing. Shared adventure.<br>Paying-crew voyages in the Caribbean on the ocean yacht Lady Athena.</p>
+    </div>
+    <div>
+      <h2 class="foot-h">Contact</h2>
+      <p>Captain Alf Grell<br>
+      S&ouml;vallsv&auml;gen 23, 457 95 Grebbestad, Sweden<br>
+      Phone and WhatsApp: <a href="tel:+46793594169">+46 793 594 169</a><br>
+      Email: <a href="mailto:alf.grell@me.com">alf.grell@me.com</a></p>
+    </div>
+    <div>
+      <h2 class="foot-h">Explore</h2>
+      <p><a href="voyages.html">Voyages</a><br><a href="yacht.html">The yacht</a><br><a href="life-aboard.html">Life aboard</a><br><a href="captain.html">Meet the captain</a><br><a href="reviews.html">Reviews</a><br><a href="faq.html">FAQ</a><br><a href="enquire.html">Book your voyage</a></p>
+    </div>
+  </div>
+  <p class="wrap legal">&copy; Lady Athena Sailing. Lady Athena is a sailing yacht with paying crew, not a charter vessel. <a href="terms.html">Booking terms</a> &middot; <a href="privacy.html">Privacy</a></p>
+</footer>
+<script src="js/site.js"></script>
+<script src="js/apply.js"></script>
+</body>
+</html>
